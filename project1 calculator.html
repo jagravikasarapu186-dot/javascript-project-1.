@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1 id="myH"></h1>
+        <p id="myP"></p>
+        <script>
+            //my heading
+            document.getElementById("myH").innerHTML = "Welcome to Simple Calculator";
+            //my paragraph
+            document.getElementById("myP").innerHTML = "This calculator performs basic arithmetic operations.";
+        </script>
+    </body>
+    <body>
+        <p>This is a simple calculator that adds,subtracts,multiplies,divides and gives a reminder two numbers.</p>
+        <h3>1.Addition</h3> 
+        <p id="result"></p>
+        <script>
+            var a = 10;
+            var b = 5;
+            var sum = a + b;
+            document.getElementById("result").innerHTML = 
+            "The sum of " + a + " + " + b + " is: " + sum;
+        </script>
+        <h3>2.Subtraction</h3>
+        <p id="result1"></p>
+        <script>
+            var a = 10;
+            var b = 5;
+            var difference = a - b;
+            document.getElementById("result1").innerHTML = 
+            "The difference of " + a + " - " + b + " is: " + difference;
+        </script> 
+        <h3>3.Multiplication</h3>
+        <p id="result2"></p>
+        <script>
+            var a = 10;
+            var b = 5;
+            var product = a * b;
+            document.getElementById("result2").innerHTML = 
+            "The product of " + a + " * " + b + " is: " + product;
+        </script>
+        <h3>4.Division</h3>
+        <p id="result3"></p>
+        <script>
+            var a = 10;
+            var b = 5;
+            var quotient = a / b;
+            document.getElementById("result3").innerHTML = 
+            "The quotient of " + a + " / " + b + " is: " + quotient;
+            </script>
+        <h3>5.Reminder</h3>
+        <p id="result4"></p>
+        <script>
+            var a = 10;
+            var b = 3;
+            var remainder = a % b;
+            document.getElementById("result4").innerHTML = 
+            "The remainder of " + a + " % " + b + " is: " + remainder;
+        </script>
+    </body>
+</html>
